@@ -68,7 +68,7 @@ namespace Custom_Developer_Menu_BZ
                 __instance.AddStoryTab();
                 __instance.AddGraphicsTab();
                 AddTeleportTab(__instance);
-                //__instance.AddPhotoToursTab();
+                __instance.AddPhotoToursTab();
                 return false;
             }
 

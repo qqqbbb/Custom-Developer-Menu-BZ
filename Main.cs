@@ -14,7 +14,7 @@ namespace Custom_Developer_Menu_BZ
     {
         public const string PLUGIN_GUID = "qqqbbb.SubnauticaBZ.CustomDeveloperMenu";
         public const string PLUGIN_NAME = "Custom Developer Menu";
-        public const string PLUGIN_VERSION = "1.0.0";
+        public const string PLUGIN_VERSION = "1.0.1";
         public new static ManualLogSource logger { get; private set; }
         private static Assembly Assembly { get; } = Assembly.GetExecutingAssembly();
         public static Config config = new Config();
